@@ -882,7 +882,7 @@ async function submitBooking(){
   setEmailStatus('book-email-status','sending','📨 Sending your confirmation email…');
 
   try {
-    // FIXED: Changed the keys here to match what sendBookingEmail() expects
+    
     await sendBookingEmail({
       to_name:  fn + (ln ? ' ' + ln : ''),
       service:  sv,
